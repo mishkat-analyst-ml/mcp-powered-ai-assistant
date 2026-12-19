@@ -319,7 +319,6 @@ Potential extensions include:
 ## 👨‍💻 Author
 
 **Mishkat Ullah**
-
-Aspiring AI Engineer | Python | LLM Applications | LangChain | LangGraph | MCP | Streamlit
+AI Engineer | Python | LLM Applications | LangChain | LangGraph | MCP | Streamlit
 
 
